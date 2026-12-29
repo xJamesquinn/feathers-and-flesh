@@ -205,6 +205,8 @@ h4 {
 .navbutton.is-active,
 .navbutton[aria-current="true"]  {
 	text-decoration: underline;
+	text-decoration-thickness: 2px;
+	text-underline-offset: 3px;
 }
 
 /*.navbutton2 {
