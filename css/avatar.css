@@ -1,0 +1,486 @@
+@font-face {
+	font-family: 'Alice';
+	src:url("../fonts/Alice-Regular.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Libre';
+	src:url("../fonts/LibreBaskerville-VariableFont_wght.ttf") format('truetype');
+}
+
+html {
+    overscroll-behavior: none;
+    scroll-behavior: smooth; /* enables scrolling animation after clicking on a navigation item */
+	scroll-padding-top: 40px; /* Matches the height of your fixed .navigation bar */
+}
+
+* {
+	box-sizing: border-box; /* prevents any padding from enlarging our elements beyond their defined dimensions */
+}
+
+.container {
+	width: 100vw; /* makes sure that the "container" div is stretched to the left and right edges of our web browser */
+	min-height: 100vh; /* stretches the "container" div to at least the height of the web browser */
+	display: flex; /* enables flexbox within this div's children */
+	flex-direction: column; /* stacks every section (children of this div) in a single column */
+	align-items: center; /* makes sure that all sections are centered on the page */
+	gap: 40px;
+}
+
+section {
+	display: flex;
+	flex-direction: column;
+	padding: 32px 20px;
+	gap: 80px;
+}
+
+.mv {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 32px 20px;
+	gap: 20px;
+}
+
+/* Typography */
+
+/* For Headers/Titles */
+
+.h1 {
+	font-family: Alice;
+	position: absolute;
+	right: 100px;
+	top: 630px;
+	color: #FFF;
+
+	font-size: 85px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	text-transform: uppercase;
+}
+
+.info {
+	font-family: Alice;
+	position: absolute;
+	right: 100px;
+	top: 430px;
+	color: #FFF;
+	text-align: right;
+
+	font-size: 30px;
+	font-style: normal;
+	font-weight: 900;
+	line-height: 120%;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
+
+/* For Subheaders */
+h3 {
+	color: #FFF;
+	font-family: Libre;
+	font-size: 32px;
+	font-style: normal;
+	font-weight: 400;
+	text-decoration: none;
+}
+
+h2 {
+	font-family: Alice;
+	font-size: 64px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	text-transform: uppercase;
+	color: #BD521E;
+}
+
+/* For Captions */
+h4 {
+	font-size: 1em;
+	color: white;
+	padding-bottom: 40px; /* gives enough space between the text and the bottom of the web browser */
+}
+
+/* Navigation Bar */
+.navigation {
+	display: flex;
+	width: 100vw;
+	height: 65px;
+	position: fixed; /* Here, we use fixed positioning so that our nav bar always stays on top of the page */
+	z-index: 1; /* having a z-index larger than 0 ensures that our nav bar is on top of other content on the page */
+	top: 0;
+	left: 0;
+	flex-direction: row; /* arranges all navigation items in a row */
+	justify-content: flex-end; /* aligns all items vertically */
+	padding: 12px 58px;
+	align-items: center;
+	gap: 41px;
+	background: rgba(0, 0, 0 , .2);
+}
+
+.home {
+	width: 100vw;
+	height: 100vh;
+	padding: 0 80px 80px 80px;
+	background: #121212;
+}
+
+.caption {
+	color: #FFF;
+	background: #121212;
+	margin-right: 400px;
+	margin-left: 80px;
+	font-size: 20px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 36px; /* 180% */
+}
+
+.videos {
+}
+
+.tickets {
+	width: 100vw;
+	height: fit-content;
+	padding: 0 80px 80px 80px;
+	background: #121212;
+	align-items: left;
+	gap: 25px;
+}
+
+.schedule {
+	display: flex;
+	width: 100vw;
+	height: 100vh;
+	padding: 0 80px 80px 80px;
+	background: #121212;
+	gap: 50px;
+}
+
+.store {
+	width: 100vw;
+	height: 100vh;
+	padding: 0 80px 80px 80px;
+	background: #121212;
+}
+
+.navbutton {
+	display: flex;
+	width: 100px;
+	height: 25px;
+	justify-content: center;
+	border-radius: 20px;
+	align-items: center;
+	flex-shrink: 0;
+	color: #FFF;
+	text-align: center;
+	font-family: Libre;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: 300;
+	line-height: normal;
+	text-transform: uppercase;
+	transition: all 0.1s;
+	text-decoration: none;
+}
+
+.svg_box {
+	width: 60px;
+	height: 40px;
+}
+
+.navbutton:hover {
+	color:#000;
+}
+
+.navbutton.past-main:hover {
+  	color:#BD521E;
+}
+
+.navbutton.past-main:hover {
+  	color:#BD521E;
+}
+
+.navbutton.is-active,
+.navbutton[aria-current="true"]  {
+	text-decoration: underline;
+}
+
+/*.navbutton2 {
+	display: flex;
+	width: 100px;
+	height: 19px;
+	justify-content: center;
+	align-items: center;
+	flex-shrink: 0;
+	color: #FFF;
+	text-align: center;
+	font-family: "Libre Baskerville";
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase;
+	transition: color 0.1s;
+	text-decoration: none;
+}
+
+.navbutton2:hover {
+	color:#BD521E;
+}*/
+
+.big_img_frame {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	width: 100vw;
+	height: 100vh;
+	overflow: hidden;
+}
+
+.big_img {
+	position: absolute;
+	top: 0px;
+	width: 100vw;
+	z-index: 0;
+	transform-origin: 529.705px 316.339px;
+	animation: big_img 12s infinite alternate cubic-bezier(0.5, 0, 0.5, 1);
+}
+
+@keyframes big_img {
+	0% { scale: 1; }
+	100% { scale: 1.5; }
+}
+
+
+
+.arrow {
+	position: absolute;
+	top: 775px;
+	left: 50%;
+	width: 24px;
+	height: 9px;
+	stroke-width: 5px;
+	stroke: #000;
+
+	transform-origin: 0px 0px;
+	animation: kf_248_304_translate_0 8s linear;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+}
+
+@keyframes kf_248_304_translate_0 {
+	0% { translate: 0px 0px; }
+	10% { translate: 0px 14px; }
+	20% { translate: 0px -3px; }
+	30% { translate: 0px 14px; }
+	40% { translate: 0px -3px; }
+	50% { translate: 0px 14px; }
+	60% { translate: 0px -3px; }
+	70% { translate: 0px 14px; }
+	80% { translate: 0px -3px; }
+	90% { translate: 0px 14px; }
+	100% { translate: 0px -3px; }
+}
+
+.paragraph {
+	color: #FFF;
+	font-family: "Libre";
+	font-size: 16px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 36px; /* 180% */
+}
+
+.mv {
+
+}
+
+.vip {
+	position: absolute;
+	left: 65%;
+	width: 500px;
+}
+
+.hall {
+	position: absolute;
+	left: 65%;
+	top: 3280px;
+	width: 500px;
+}
+
+.v_button {
+	color: #FFF;
+	text-align: center;
+	text-anchor: middle;
+	font-family: "Libre Baskerville";
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 36px; /* 225% */
+	text-transform: uppercase;
+	text-decoration: none;
+	width: fit-content;
+	height: fit-content;
+	padding: 8px;
+	padding-left: 30px;
+	padding-right: 30px;
+	border-radius: 18.257px;
+	background-image: url("../images/vid_button.png");
+	background-size: cover;
+}
+
+.v_button:hover {
+	background-image: url("../images/vid_button2.png");
+	color: #000;
+}
+
+.merch_button {
+	margin-top: -50px;
+	align-self: center;
+	color: #FFF;
+	text-align: center;
+	text-anchor: middle;
+	font-family: "Libre Baskerville";
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 700;
+	line-height: 36px; /* 225% */
+	text-transform: uppercase;
+	text-decoration: none;
+	width: fit-content;
+	height: fit-content;
+	padding: 8px;
+	padding-left: 30px;
+	padding-right: 30px;
+	border-radius: 18.257px;
+	background-image: url("../images/vid_button.png");
+	background-size: cover;
+}
+
+.merch_button:hover {
+	background-image: url("../images/vid_button2.png");
+	color: #000;
+}
+
+/*#update {
+	width: 500px;
+	height: 300px;
+	position: fixed;
+	left: 50%;
+	top: 50%;
+	margin-left: -250px;
+	margin-top: -150px;
+	font-size: 12em;
+	color: darkred;
+	text-align: center;
+	z-index: 10;
+}*/
+
+.spacer {
+	height: 100px;
+}
+
+.hour {
+	height: 100px;
+	color: #FFF;
+	font-family: Libre;
+	font-size: 55px;
+	font-style: normal;
+	font-weight: 900;
+	text-decoration: none;
+}
+
+.sched {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between
+}
+
+.footer_img {
+	mix-blend-mode: darken;
+	bottom: 0px;
+	z-index: -1;
+	pointer-events: none
+}
+
+.footer {
+	margin: 0px;
+	padding: 0px;
+	height: fit-content;
+	align-items: end;
+	pointer-events: none
+}
+
+.band_img {
+	width: 70vw;
+}
+
+.band_caption {
+	margin-top: -15px;
+	margin-left: 200px;
+	margin-right: 200px;
+	color: #DDD;
+	font-family: Libre;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 400;
+}
+
+.store_grid {
+	align-self: center;
+	display: grid;
+	grid-template-columns: 500px 500px;
+	grid-template-rows: 500px 500px;
+	gap: 50px;
+}
+
+.store_item1 {
+	width: 500px;
+	background-image: url("../images/short1.png");
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-color: rgba(100, 80, 60, 0.25);
+}
+
+.store_item1:hover {
+	background-image: url("../images/short2.png");
+}
+
+.store_item2 {
+	width: 500px;
+	background-image: url("../images/long1.png");
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-color: rgba(100, 80, 60, 0.25);
+}
+
+.store_item2:hover {
+	background-image: url("../images/long2.png");
+}
+
+.store_item3 {
+	width: 500px;
+	background-image: url("../images/hoodie1.png");
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-color: rgba(100, 80, 60, 0.25);
+}
+
+.store_item3:hover {
+	background-image: url("../images/hoodie2.png");
+}
+
+.store_item4 {
+	width: 500px;
+	background-image: url("../images/ornament.png");
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-color: rgba(100, 80, 60, 0.25);
+}
+
+.store_item4:hover {
+	background-image: url("../images/ornament2.png");
+}

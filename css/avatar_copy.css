@@ -1,0 +1,83 @@
+@font-face {
+	font-family: 'Alice';
+	src:url("../fonts/Alice-Regular.ttf") format('truetype');
+}
+
+* {
+	box-sizing: border-box; /* prevents any padding from enlarging our elements beyond their defined dimensions */
+}
+
+
+
+.homepage {
+	width: auto;
+	height: 4615px;
+	padding: 0 80px 80px 80px;
+	background: #121212;
+}
+
+.navbar {
+	display: flex;
+	width: auto;
+	height: 65px;
+	padding: 12px 58px;
+	justify-content: flex-end;
+	align-items: center;
+	gap: 41px;
+	justify-self: center;
+
+}
+
+.navbutton {
+	display: flex;
+	width: 100px;
+	height: 19px;
+	justify-content: center;
+	align-items: center;
+	flex-shrink: 0;
+	color: #FFF;
+	text-align: center;
+	font-family: "Libre Baskerville";
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase;
+	transition: color 0.1s;
+	text-decoration: none;
+}
+
+.navbutton:hover {
+	color:#000;
+}
+
+.big_img {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	background-image: url("../images/owl_tree.png");
+	width: 100%;
+	height: 105%;
+	background-position: center;
+	background-size: cover;
+}
+
+.header {
+	font-family: Alice;
+	position: absolute;
+	right: 100px;
+	top: 630px;
+	color: #FFF;
+
+	font-size: 85px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+	text-transform: uppercase;
+}
+
+html {
+    overscroll-behavior: none;
+    scroll-behavior: smooth; /* enables scrolling animation after clicking on a navigation item */
+	scroll-padding-top: 40px; /* Matches the height of your fixed .navigati
+}
