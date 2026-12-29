@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+	<head>
+
+		<meta charset="UTF-8">
+
+		<!-- CSS Files -->
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/avatar.css" />
+		<script src="js/jquery.js"></script>
+	
+		<!-- Title of your web page -->	
+		<title>Feathers & Flesh</title>
+
+	</head>
+
+	<body style="background-color:#121212;">
+	<div class="container">
+
+		<section class="home" id="home">
+			
+			<div class="big_img_frame">
+
+				<nav class="navigation" aria-label="Primary">
+					<a class='navbutton' href="#home">Home</a>
+					<a class='navbutton' href="#videos">Videos</a>
+					<a class='navbutton' href="#tickets">Tickets</a>
+					<a class='navbutton' href="#schedule">Schedule</a>
+					<a class='navbutton' href="#store">Store</a>
+				</nav>
+
+				<img src="images/owl_tree.png" class="big_img">
+
+				<p class="h1">Feathers & Flesh</p>
+				<p class="info"><br>March 30, 2027<br>Royal Albert Hall<br>London, UK<br><br><br><br><br>10th Anniversary Show</p>
+
+				<a class="svg_box" href="#videos">
+				<svg class="arrow" xmlns="http://www.w3.org/2000/svg" width="29" height="14" viewBox="0 0 29 14" fill="none">
+				<path d="M2.50012 2.50012L14.5001 11.5001L26.5001 2.50012" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+				</svg>
+				</a>
+
+			</div>
+
+		</section>
+		
+		<p class="caption">Join 
+			<span style="color: #BD521E">AVATAR</span>
+			at an exclusive, one night only, show celebrating 10 Years of Feathers & Flesh. The epic event at the legendary Royal Albert Hall will feature its famed organ, along with a production including a choir, dancers, and more.</p>
+		
+		<section class="videos" id="videos">
+			
+			<div class="mv">
+			<h3>New Land (Official Music Video)</h3>
+			<video width="1000" controls>
+			<source src="images/new_land.mp4" type="video/mp4">
+			Your browser does not support HTML video.
+			</video>
+			</div>
+
+			<div class="mv">
+			<h3>The Eagle Has Landed (Official Music Video)</h3>
+			<video width="1000" controls>
+			<source src="images/eagle.mp4" type="video/mp4">
+			Your browser does not support HTML video.
+			</video>
+			<a class="v_button" href="https://www.youtube.com/channel/UCyaPf0E-PRRZH3UvvxNPeEw">See more videos</a>
+			</div>
+
+		</section>
+		<br><br><br><br>
+		<section class="tickets" id="tickets">
+		<h2>Secret Gathering</h2>
+		<p class="paragraph">Meet the band and be a part of this exclusive, behind-the-curtain experience.
+		<br>This package grants you access to the Secret Gathering, where you will get<br>face to face with Avatar. It also includes:
+		<br>•&emsp;&emsp;An exclusive poster in a custom poster tube
+		<br>•&emsp;&emsp;A Secret Gathering tote bag
+		<br>•&emsp;&emsp;A Secret Gathering patch
+		<br>•&emsp;&emsp;A laminate and lanyard
+		<br><br>
+		A concert ticket is NOT included in the purchase of a Secret Gathering.</p>
+		<img class="vip" src="images/vip.png">
+		<a class="v_button" >Get Secret Gathering</a>
+		<div class="spacer"></div>
+		<h2>Concert Tickets</h2>
+		<p class="paragraph">Swedish metallers AVATAR have announced a monumental evening of music,<br>pipe organs, dancers and theatrics at London's historic Royal Albert Hall on<br>March 30, 2027. The band will present a one-night-only performance celebrating<br>the tenth anniversary of their landmark concept album Feathers & Flesh.
+		<br><br>
+		Please note, ONLY Feathers and Flesh songs will be performed.</p>
+		<img class="hall" src="images/hall.png">
+		<a class="v_button" >Get Tickets</a>
+		</section>
+		<img src="images/band_photo.jpg" class="band_img">
+		<p class="band_caption">From left to right: Tim Öhrström (guitar), Henrik Sandelin (bass), Jonas "Kungen" Jarlsby (guitar), John Alfredsson (drums), and Johannes Eckerström (vocals).</p>
+		<section class="schedule" id="schedule">
+		<div class="spacer"></div>
+		<div class="sched">
+		<p class="hour">4:30 PM</p>
+		<p class="hour">Secret Gathering</p>
+		</div>
+		<div class="sched">
+		<p class="hour">6:00 PM</p>
+		<p class="hour">Doors Open</p>
+		</div>
+		<div class="sched">
+		<p class="hour">7:00 PM</p>
+		<p class="hour">Show Begins</p>
+		</div>
+		</section>
+		<section class="store" id="store">
+		<div class="store_grid">
+			<div class="store_item1"></div>
+			<div class="store_item2"></div>
+			<div class="store_item3"></div>
+			<div class="store_item4"></div>
+		</div>
+		<a class="merch_button">More merch</a>
+		</section>
+
+		<section class="footer" id="footer">
+		<img src="images/footer.png" class="footer_img">
+		</section>
+
+
+	</div>
+	</body>
+
+
+		<!-- Java Script: Found on Stack Overflow -->
+		<script>
+        // Source - https://stackoverflow.com/a/20437992
+		// Posted by taylorleejones, modified by community. See post 'Timeline' for change history
+		// Retrieved 2026-12-16, License - CC BY-SA 3.0
+
+		// get the value of the bottom of the #main element by adding the offset of that element plus its height, set it as a variable
+
+			$(document).scroll(function() {
+
+				var y = Math.round($(document).scrollTop());
+				$("#update").html(y);
+
+				// if (y > 0 && y < 300) {
+				// 	$("#update").fadeOut();
+				// }
+
+				// else {
+				// 	$("#update").fadeIn();
+				// }
+
+			});
+
+		var mainbottom = $('#home').offset().top + $('#home').height() + 60;
+
+		// on scroll, 
+		$(window).on('scroll',function(){
+
+		    // we round here to reduce a little workload
+		    var stop = Math.round($(window).scrollTop());
+
+		    if (stop > mainbottom) {
+		        $('.navbutton').addClass('past-main');
+		    } else {
+		        $('.navbutton').removeClass('past-main');
+		    }
+
+		});
+    	</script>
+    	<script>
+    		const sections = document.querySelectorAll('section[id]');
+			const navLinks = document.querySelectorAll('.navbutton');
+
+			const observer = new IntersectionObserver(
+			  (entries) => {
+			    entries.forEach((entry) => {
+			      if (!entry.isIntersecting) return;
+			      const id = entry.target.getAttribute('id');
+			      navLinks.forEach((link) => {
+			        const active = link.getAttribute('href') === `#${id}`;
+			        link.classList.toggle('is-active', active);
+			        if (active) {
+			          link.setAttribute('aria-current', 'true');
+			        } else {
+			          link.removeAttribute('aria-current');
+			        }
+			      });
+			    });
+			  },
+			  { rootMargin: '-35% 0px -55% 0px', threshold: 0 }
+			);
+
+			sections.forEach((section) => observer.observe(section));
+
+    	</script>
+		<!-- <script>
+		// Source - https://stackoverflow.com/a/36121666
+		// Posted by John William Domingo, modified by community. See post 'Timeline' for change history
+		// Retrieved 2026-12-26, License - CC BY-SA 3.0
+
+		$(window).on("scroll", function() {
+		  var currentPos = $(window).scrollTop();
+
+		  $('.navigation li a').each(function() {
+		    var sectionLink = $(this);
+		    // capture the height of the navbar
+		    var navHeight = $('#nav-wrapper').outerHeight() + 1;
+		    var section = $(sectionLink.attr('href'));
+
+		    // subtract the navbar height from the top of the section
+		    if(section.position().top - navHeight  <= currentPos && sectionLink.offset().top + section.height()> currentPos) {
+		      $('.nav li').removeClass('active');
+		      sectionLink.parent().addClass('active');
+		    } else {
+		      sectionLink.parent().removeClass('active');
+		    }
+		  });        
+		});
+		</script> -->
+</html>
