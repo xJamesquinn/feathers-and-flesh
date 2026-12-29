@@ -48,8 +48,8 @@ section {
 .h1 {
 	font-family: Alice;
 	position: absolute;
-	right: 100px;
-	top: 630px;
+	right: 6.5vw;
+	top: 76vh;
 	color: #FFF;
 
 	font-size: 85px;
@@ -62,8 +62,8 @@ section {
 .info {
 	font-family: Alice;
 	position: absolute;
-	right: 100px;
-	top: 430px;
+	right: 6.5vw;
+	top: 52vh;
 	color: #FFF;
 	text-align: right;
 
@@ -188,6 +188,9 @@ h4 {
 .svg_box {
 	width: 60px;
 	height: 40px;
+	position: absolute;
+	right: 50vw;
+	top: 95vh;
 }
 
 .navbutton:hover {
@@ -258,9 +261,6 @@ h4 {
 
 
 .arrow {
-	position: absolute;
-	top: 775px;
-	left: 50%;
 	width: 24px;
 	height: 9px;
 	stroke-width: 5px;
@@ -412,6 +412,7 @@ h4 {
 	margin: 0px;
 	padding: 0px;
 	height: fit-content;
+	width: 100vw;
 	align-items: end;
 	pointer-events: none
 }
