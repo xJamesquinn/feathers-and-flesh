@@ -106,7 +106,7 @@ h4 {
 .navigation {
 	display: flex;
 	width: 100vw;
-	height: 65px;
+	height: 45px;
 	position: fixed; /* Here, we use fixed positioning so that our nav bar always stays on top of the page */
 	z-index: 1; /* having a z-index larger than 0 ensures that our nav bar is on top of other content on the page */
 	top: 0;
@@ -298,14 +298,14 @@ h4 {
 }
 
 .vip {
-	position: absolute;
-	left: 65%;
+	position: relative;
+	right: 80px
 	width: 500px;
 }
 
 .hall {
-	position: absolute;
-	left: 65%;
+	position: relative;
+	right:80px
 	top: 3280px;
 	width: 500px;
 }
