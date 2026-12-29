@@ -17,6 +17,10 @@ html {
 	box-sizing: border-box; /* prevents any padding from enlarging our elements beyond their defined dimensions */
 }
 
+body {
+	overflow-x: clip;
+}
+
 .container {
 	width: 100vw; /* makes sure that the "container" div is stretched to the left and right edges of our web browser */
 	min-height: 100vh; /* stretches the "container" div to at least the height of the web browser */
