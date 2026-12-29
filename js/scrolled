@@ -1,0 +1,5 @@
+const navbar = document.querySelector(".navbutton");
+
+window.addEventListener("scroll", () => {
+  navbar.classList.toggle("scrolled", window.scrollY > 100vh);
+});
